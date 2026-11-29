@@ -130,9 +130,25 @@ footer.fixed-bottom {
       }
     }
 
-    .abstract.hidden.open,
-    .abstract {
-      border-color: var(--global-divider-color);
+    // Abstract: thin burgundy rule on the left, no box, left-aligned
+    div.abstract.hidden {
+      border: none;
+      border-left: 2px solid var(--global-theme-color);
+      border-radius: 0;
+      text-align: left;
+      margin-top: 0.75rem;
+      padding-left: 0.9rem;
+
+      p {
+        margin: 0;
+        font-size: 0.9rem;
+        line-height: 1.65;
+        color: #3d3934;
+      }
+    }
+
+    div.abstract.hidden.open {
+      border-color: var(--global-theme-color);
     }
   }
 }
