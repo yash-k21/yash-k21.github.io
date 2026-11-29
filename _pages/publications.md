@@ -15,7 +15,7 @@ nav_order: 2
 
 </div>
 
-<div class="section-label">Other projects</div>
+<div class="section-label">Course projects</div>
 
 <div class="publications">
 

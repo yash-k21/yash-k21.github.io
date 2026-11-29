@@ -17,14 +17,14 @@ now:
     text: Presenting at the 21st Annual Conference on Economic Growth and Development, ISI Delhi
   - date: Dec 2026
     text: Presenting at the Delhi School of Economics Winter School
-  - date: 2027
+  - date: Aug 2027
     text: Joining the Fama-Miller Center at Chicago Booth as a Research Professional
 
 selected:
   - title: Do Politics Shape Economic Recovery through Federal Disaster Assistance?
     meta: with Parush Arora and Derek Tran · Working paper
     url: /publications/#politicsDisasterAid
-  - title: "Coming Home to Build: Return Migration and Firm Creation in India"
+  - title: "Coming Home to Build: Return Migration and Entrepreneurship in India"
     meta: Undergraduate thesis with Kanika Mahajan · In progress
     url: /publications/#returnMigration
 ---
