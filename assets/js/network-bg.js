@@ -49,7 +49,7 @@
         const b = nodes[j];
         const d = Math.hypot(a.x - b.x, a.y - b.y);
         if (d < LINK_DIST) {
-          ctx.strokeStyle = `rgba(${INK},${(0.05 * (1 - d / LINK_DIST)).toFixed(3)})`;
+          ctx.strokeStyle = `rgba(${INK},${(0.08 * (1 - d / LINK_DIST)).toFixed(3)})`;
           ctx.beginPath();
           ctx.moveTo(a.x, a.y);
           ctx.lineTo(b.x, b.y);
@@ -60,7 +60,7 @@
       const dm = mouse.active ? Math.hypot(a.x - mouse.x, a.y - mouse.y) : Infinity;
       const k = dm < CURSOR_DIST ? 1 - dm / CURSOR_DIST : 0;
       if (k > 0) {
-        ctx.strokeStyle = `rgba(${ACCENT},${(0.22 * k).toFixed(3)})`;
+        ctx.strokeStyle = `rgba(${ACCENT},${(0.3 * k).toFixed(3)})`;
         ctx.beginPath();
         ctx.moveTo(a.x, a.y);
         ctx.lineTo(mouse.x, mouse.y);
@@ -69,7 +69,7 @@
 
       ctx.beginPath();
       ctx.arc(a.x, a.y, 1.4 + k, 0, Math.PI * 2);
-      ctx.fillStyle = k > 0 ? `rgba(${ACCENT},${(0.15 + 0.35 * k).toFixed(2)})` : `rgba(${INK},0.12)`;
+      ctx.fillStyle = k > 0 ? `rgba(${ACCENT},${(0.2 + 0.4 * k).toFixed(2)})` : `rgba(${INK},0.18)`;
       ctx.fill();
     }
 
