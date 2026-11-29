@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /cv/
-title: cv
+title: CV
 nav: true
 nav_order: 5
 cv_pdf: cv_github.pdf # you can also use external links here
@@ -14,7 +14,7 @@ cv_pdf: cv_github.pdf # you can also use external links here
   src="../assets/pdf/cv_github.pdf"
   width="100%"
   height="900px"
-  style="border: none;">
+  style="border: none; border-radius: 12px; overflow: hidden; box-shadow: 0 0 0 1px #e4dcca;">
 </iframe>
 
 
