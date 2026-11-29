@@ -30,5 +30,3 @@ selected:
 ---
 
 I am a fourth-year undergraduate in Economics, with a minor in Mathematics, at [Ashoka University](https://www.ashoka.edu.in). In 2027 I will join the [Fama-Miller Center](https://www.chicagobooth.edu/research/fama-miller) at Chicago Booth as a Research Professional.
-
-My research uses causal inference and machine learning to study questions in finance and macroeconomics.
