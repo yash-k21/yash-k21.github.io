@@ -2,18 +2,12 @@
 layout: page
 permalink: /publications/
 title: research
-description: 
+description:
 nav: true
 nav_order: 2
 ---
 
-<hr class="section-divider">
-
-<h2 style="text-align:center; color: var(--global-theme-color);">
-  Working Papers
-</h2>
-
-<hr class="section-divider">
+<div class="section-label">Working papers</div>
 
 <div class="publications">
 
@@ -21,18 +15,10 @@ nav_order: 2
 
 </div>
 
-<hr class="section-divider">
-
-<h2 style="text-align:center; color: var(--global-theme-color);">
-  Other Projects
-</h2>
-
-<hr class="section-divider">
+<div class="section-label">Other projects</div>
 
 <div class="publications">
 
 {% bibliography --query @*[keywords~=course_project] %}
 
 </div>
-
-<hr class="section-divider">

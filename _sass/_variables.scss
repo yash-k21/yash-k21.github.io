@@ -26,6 +26,15 @@ $pink-color: #f92080 !default;
 $pink-color-light: #ffdddd !default;
 $yellow-color: #efcc00 !default;
 
+// Site palette (light beige + burgundy)
+$beige-color: #fbf8f2;
+$beige-color-dark: #f3ede2;
+$ink-color: #2a2723;
+$ink-color-muted: #6b655b;
+$rule-color: #ece5d8;
+$burgundy-color: #7a2e2e;
+$burgundy-color-light: #b56a5f;
+
 
 $grey-color: #828282 !default;
 $grey-color-light: color.adjust($grey-color, $lightness: 40%);
