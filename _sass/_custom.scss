@@ -136,7 +136,6 @@ footer.fixed-bottom {
       border-left: 2px solid var(--global-theme-color);
       border-radius: 0;
       text-align: left;
-      margin-top: 0.75rem;
       padding-left: 0.9rem;
 
       p {
@@ -149,6 +148,7 @@ footer.fixed-bottom {
 
     div.abstract.hidden.open {
       border-color: var(--global-theme-color);
+      margin-top: 0.75rem;
     }
   }
 }
