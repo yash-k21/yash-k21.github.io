@@ -18,7 +18,7 @@ now:
   - date: Dec 2026
     text: Presenting at the Delhi School of Economics Winter School
   - date: Aug 2027
-    text: Joining the Fama-Miller Center at Chicago Booth as a Research Professional
+    text: Joining the Fama-Miller Center at Chicago Booth as a Research Professional (Predoc)
 
 selected:
   - title: Do Politics Shape Economic Recovery through Federal Disaster Assistance?
@@ -29,4 +29,4 @@ selected:
     url: /publications/#returnMigration
 ---
 
-I am a fourth-year undergraduate in Economics, with a minor in Mathematics, at [Ashoka University](https://www.ashoka.edu.in). In 2027 I will join the [Fama-Miller Center](https://www.chicagobooth.edu/research/fama-miller) at Chicago Booth as a Research Professional.
+I am a fourth-year undergraduate in Economics, with a minor in Mathematics, at [Ashoka University](https://www.ashoka.edu.in). In 2027 I will join the [Fama-Miller Center](https://www.chicagobooth.edu/research/fama-miller) at Chicago Booth as a Research Professional (Predoc).
